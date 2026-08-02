@@ -1,0 +1,1738 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-08-02 22:38+0500\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: apps/accounts/forms.py:10 templates/accounts/password_reset.html:13
+#: templates/core/admin_dashboard.html:36 templates/core/admin_users.html:25
+msgid "Email"
+msgstr "Email"
+
+#: apps/accounts/forms.py:25 templates/core/admin_dashboard.html:36
+msgid "Foydalanuvchi nomi"
+msgstr "Username"
+
+#: apps/accounts/forms.py:26
+msgid "Parol"
+msgstr "Password"
+
+#: apps/accounts/forms.py:32 apps/core/middleware.py:30
+msgid "Sabab ko'rsatilmagan."
+msgstr "No reason given."
+
+#: apps/accounts/forms.py:34 apps/core/middleware.py:29
+#, python-format
+msgid "Hisobingiz bloklangan. %(reason)s"
+msgstr "Your account is blocked. %(reason)s"
+
+#: apps/accounts/forms.py:43
+msgid "Admin login"
+msgstr "Admin login"
+
+#: apps/accounts/forms.py:44
+msgid "Admin parol"
+msgstr "Admin password"
+
+#: apps/accounts/forms.py:49
+msgid "Bu sahifaga faqat administrator kira oladi."
+msgstr "Only an administrator can access this page."
+
+#: apps/accounts/forms.py:55
+msgid "Sotuvchiman - kitob sotmoqchiman"
+msgstr "I'm a seller - I want to sell books"
+
+#: apps/accounts/forms.py:56
+msgid "Sotib oluvchiman - kitob o'qimoqchiman"
+msgstr "I'm a buyer - I want to read books"
+
+#: apps/accounts/forms.py:59
+msgid "Kim bo'lib kirmoqchisiz?"
+msgstr "Who do you want to be?"
+
+#: apps/accounts/forms.py:65 apps/accounts/models.py:11
+#: templates/accounts/role_select.html:23 templates/books/checkout.html:78
+#: templates/books/detail.html:40 templates/core/admin_dashboard.html:58
+msgid "Sotuvchi"
+msgstr "Seller"
+
+#: apps/accounts/forms.py:65 apps/accounts/models.py:12
+#: templates/accounts/role_select.html:23
+msgid "Sotib oluvchi"
+msgstr "Buyer"
+
+#: apps/accounts/forms.py:67 templates/accounts/settings.html:15
+msgid "Rejim"
+msgstr "Mode"
+
+#: apps/accounts/forms.py:76
+msgid "Bir-ikki og'iz o'zingiz haqingizda"
+msgstr "A few words about yourself"
+
+#: apps/accounts/forms.py:89 apps/accounts/forms.py:131
+msgid "Summa (so'm)"
+msgstr "Amount (UZS)"
+
+#: apps/accounts/forms.py:95 apps/accounts/forms.py:137
+#: apps/accounts/models.py:136 apps/books/forms.py:60
+msgid "Karta raqami"
+msgstr "Card number"
+
+#: apps/accounts/forms.py:99 apps/books/forms.py:64
+msgid "Amal qilish muddati"
+msgstr "Expiry date"
+
+#: apps/accounts/forms.py:108 apps/accounts/forms.py:150
+#, python-format
+msgid "Eng kam summa %(min)s so'm."
+msgstr "The minimum amount is %(min)s UZS."
+
+#: apps/accounts/forms.py:112
+#, python-format
+msgid "Eng ko'p summa %(max)s so'm."
+msgstr "The maximum amount is %(max)s UZS."
+
+#: apps/accounts/forms.py:119 apps/accounts/forms.py:162 apps/books/forms.py:75
+msgid "Karta raqami 12-19 ta raqamdan iborat bo'lishi kerak."
+msgstr "The card number must contain 12 to 19 digits."
+
+#: apps/accounts/forms.py:138
+msgid "Pul shu kartaga o'tkaziladi."
+msgstr "The money will be transferred to this card."
+
+#: apps/accounts/forms.py:154
+#, python-format
+msgid "Balansingizda buncha mablag' yo'q. Mavjud: %(balance)s so'm."
+msgstr "Your balance is too low. Available: %(balance)s so'm."
+
+#: apps/accounts/models.py:10
+msgid "Tanlanmagan"
+msgstr "Not selected"
+
+#: apps/accounts/models.py:16 templates/base.html:67
+msgid "Yorug'"
+msgstr "Light"
+
+#: apps/accounts/models.py:17 templates/base.html:69
+msgid "Qorong'i"
+msgstr "Dark"
+
+#: apps/accounts/models.py:21 templates/core/admin_dashboard.html:36
+#: templates/core/admin_user_detail.html:36 templates/core/admin_users.html:26
+msgid "Rol"
+msgstr "Role"
+
+#: apps/accounts/models.py:22 templates/accounts/settings.html:34
+#: templates/base.html:63
+msgid "Mavzu"
+msgstr "Theme"
+
+#: apps/accounts/models.py:24 templates/accounts/settings.html:46
+#: templates/base.html:74 templates/books/checkout.html:70
+#: templates/books/my_books.html:19 templates/core/admin_user_detail.html:38
+msgid "Til"
+msgstr "Language"
+
+#: apps/accounts/models.py:29 templates/core/admin_user_detail.html:37
+msgid "Telefon raqami"
+msgstr "Phone number"
+
+#: apps/accounts/models.py:30
+msgid "Profil rasmi"
+msgstr "Profile photo"
+
+#: apps/accounts/models.py:31 templates/accounts/settings.html:97
+#: templates/books/checkout.html:86 templates/books/my_library.html:6
+msgid "Hisob balansi"
+msgstr "Account balance"
+
+#: apps/accounts/models.py:32
+msgid "O'zingiz haqingizda"
+msgstr "About you"
+
+#: apps/accounts/models.py:33 templates/core/admin_user_detail.html:21
+#: templates/core/admin_users.html:45
+msgid "Bloklangan"
+msgstr "Blocked"
+
+#: apps/accounts/models.py:34 templates/core/admin_user_detail.html:42
+msgid "Bloklash sababi"
+msgstr "Block reason"
+
+#: apps/accounts/models.py:38 templates/core/admin_users.html:24
+msgid "Foydalanuvchi"
+msgstr "User"
+
+#: apps/accounts/models.py:39 templates/base.html:32
+#: templates/core/admin_broadcast.html:6
+#: templates/core/admin_user_detail.html:6 templates/core/admin_users.html:3
+#: templates/core/admin_users.html:9
+msgid "Foydalanuvchilar"
+msgstr "Users"
+
+#: apps/accounts/models.py:76
+msgid "Qabul qiluvchi"
+msgstr "Recipient"
+
+#: apps/accounts/models.py:83
+msgid "Yuboruvchi"
+msgstr "Sender"
+
+#: apps/accounts/models.py:85 apps/core/admin_views.py:26
+msgid "Sarlavha"
+msgstr "Subject"
+
+#: apps/accounts/models.py:86 apps/core/admin_views.py:27
+msgid "Xabar matni"
+msgstr "Message text"
+
+#: apps/accounts/models.py:87
+msgid "Hammaga"
+msgstr "To everyone"
+
+#: apps/accounts/models.py:92
+msgid "Administrator xabari"
+msgstr "Admin message"
+
+#: apps/accounts/models.py:93
+msgid "Administrator xabarlari"
+msgstr "Admin messages"
+
+#: apps/accounts/models.py:107 apps/accounts/models.py:135
+#: templates/accounts/topup.html:53
+msgid "Summa"
+msgstr "Amount"
+
+#: apps/accounts/models.py:108 apps/books/models.py:118
+msgid "Karta oxirgi 4 raqami"
+msgstr "Card last 4 digits"
+
+#: apps/accounts/models.py:113
+msgid "Hisob to'ldirish"
+msgstr "Top-up"
+
+#: apps/accounts/models.py:114
+msgid "Hisob to'ldirishlar"
+msgstr "Top-ups"
+
+#: apps/accounts/models.py:128
+msgid "Ko'rib chiqilmoqda"
+msgstr "Under review"
+
+#: apps/accounts/models.py:129 templates/core/admin_withdrawals.html:24
+msgid "To'landi"
+msgstr "Paid"
+
+#: apps/accounts/models.py:130
+msgid "Rad etildi"
+msgstr "Rejected"
+
+#: apps/accounts/models.py:137
+msgid "Holati"
+msgstr "Status"
+
+#: apps/accounts/models.py:138
+msgid "Administrator izohi"
+msgstr "Administrator comment"
+
+#: apps/accounts/models.py:140
+msgid "Ko'rib chiqilgan vaqti"
+msgstr "Reviewed at"
+
+#: apps/accounts/models.py:144
+msgid "Pul yechish so'rovi"
+msgstr "Withdrawal request"
+
+#: apps/accounts/models.py:145 templates/core/admin_withdrawals.html:3
+#: templates/core/admin_withdrawals.html:7
+msgid "Pul yechish so'rovlari"
+msgstr "Withdrawal requests"
+
+#: apps/accounts/views.py:40
+msgid "Ro'yxatdan muvaffaqiyatli o'tdingiz!"
+msgstr "You have registered successfully!"
+
+#: apps/accounts/views.py:60
+msgid "Tizimdan chiqdingiz."
+msgstr "You have been logged out."
+
+#: apps/accounts/views.py:75
+msgid "Rolingiz saqlandi!"
+msgstr "Your role has been saved!"
+
+#: apps/accounts/views.py:96
+msgid "Sozlamalar saqlandi."
+msgstr "Settings saved."
+
+#: apps/accounts/views.py:131
+#, python-format
+msgid "Hisobingiz %(amount)s so'mga to'ldirildi."
+msgstr "Your balance was topped up by %(amount)s UZS."
+
+#: apps/accounts/views.py:164
+msgid "Balansingizda buncha mablag' yo'q."
+msgstr "Your balance is too low."
+
+#: apps/accounts/views.py:173
+msgid ""
+"So'rov yuborildi. Administrator tasdiqlagach, pul kartangizga o'tkaziladi."
+msgstr ""
+
+#: apps/books/forms.py:68 apps/books/models.py:119
+msgid "Uy manzili"
+msgstr "Home address"
+
+#: apps/books/forms.py:69
+msgid "Shahar, ko'cha, uy raqami"
+msgstr "City, street, house number"
+
+#: apps/books/forms.py:86 templates/books/_reviews.html:34
+msgid "Javob yozing..."
+msgstr "Write a reply..."
+
+#: apps/books/forms.py:97
+msgid "Fikringiz (ixtiyoriy)"
+msgstr "Your comment (optional)"
+
+#: apps/books/models.py:13
+msgid "Janr nomi"
+msgstr "Genre name"
+
+#: apps/books/models.py:17
+msgid "Janr"
+msgstr "Genre"
+
+#: apps/books/models.py:18 templates/core/admin_dashboard.html:17
+msgid "Janrlar"
+msgstr "Genres"
+
+#: apps/books/models.py:25
+msgid "Muallif to'liq ismi"
+msgstr "Author's full name"
+
+#: apps/books/models.py:26
+msgid "Muallif haqida"
+msgstr "About the author"
+
+#: apps/books/models.py:36 templates/books/detail.html:20
+#: templates/books/my_books.html:19
+msgid "Muallif"
+msgstr "Author"
+
+#: apps/books/models.py:37 templates/base.html:18
+#: templates/books/author_list.html:3 templates/books/author_list.html:6
+#: templates/core/admin_dashboard.html:16 templates/core/home.html:22
+msgid "Mualliflar"
+msgstr "Authors"
+
+#: apps/books/models.py:48
+msgid "Kitob nomi"
+msgstr "Book title"
+
+#: apps/books/models.py:52
+msgid "Kitob tili"
+msgstr "Book language"
+
+#: apps/books/models.py:53
+msgid "Sahifalar soni"
+msgstr "Number of pages"
+
+#: apps/books/models.py:54
+msgid "Narxi (so'm)"
+msgstr "Price (UZS)"
+
+#: apps/books/models.py:55
+msgid "Tavsif"
+msgstr "Description"
+
+#: apps/books/models.py:56
+msgid "Muqova"
+msgstr "Cover"
+
+#: apps/books/models.py:62
+msgid "Kitob fayli (faqat PDF)"
+msgstr "Book file (PDF only)"
+
+#: apps/books/models.py:65
+msgid "Nashr yili"
+msgstr "Publication year"
+
+#: apps/books/models.py:66 templates/books/my_books.html:20
+msgid "Sotuvda"
+msgstr "On sale"
+
+#: apps/books/models.py:72 templates/books/seller_dashboard.html:70
+msgid "Kitob"
+msgstr "Book"
+
+#: apps/books/models.py:73 templates/base.html:17
+#: templates/books/seller_dashboard.html:36
+#: templates/core/admin_user_detail.html:28 templates/core/home.html:18
+msgid "Kitoblar"
+msgstr "Books"
+
+#: apps/books/models.py:125
+msgid "Xarid"
+msgstr "Purchase"
+
+#: apps/books/models.py:126 templates/core/admin_user_detail.html:29
+msgid "Xaridlar"
+msgstr "Purchases"
+
+#: apps/books/models.py:143
+msgid "Joriy sahifa"
+msgstr "Current page"
+
+#: apps/books/models.py:144
+msgid "Jami sahifa"
+msgstr "Total pages"
+
+#: apps/books/models.py:150
+msgid "O'qish holati"
+msgstr "Reading progress"
+
+#: apps/books/models.py:151
+msgid "O'qish holatlari"
+msgstr "Reading progress"
+
+#: apps/books/models.py:176 templates/books/checkout.html:100
+#: templates/books/seller_dashboard.html:75
+msgid "Yoqtirish"
+msgstr "Like"
+
+#: apps/books/models.py:177
+msgid "Yoqtirishlar"
+msgstr "Likes"
+
+#: apps/books/models.py:199
+msgid "Sharh"
+msgstr "Review"
+
+#: apps/books/models.py:200 templates/books/detail.html:72
+#: templates/core/admin_dashboard.html:21
+msgid "Sharhlar"
+msgstr "Reviews"
+
+#: apps/books/models.py:224
+msgid "Izoh yoqtirishi"
+msgstr "Review like"
+
+#: apps/books/models.py:225
+msgid "Izoh yoqtirishlari"
+msgstr "Review likes"
+
+#: apps/books/models.py:236 apps/books/models.py:241
+msgid "Javob"
+msgstr "Reply"
+
+#: apps/books/models.py:242
+msgid "Javoblar"
+msgstr "Replies"
+
+#: apps/books/models.py:266
+msgid "Javob yoqtirishi"
+msgstr "Reply like"
+
+#: apps/books/models.py:267
+msgid "Javob yoqtirishlari"
+msgstr "Reply likes"
+
+#: apps/books/views.py:199
+msgid "Siz bu kitobni allaqachon sotib olgansiz."
+msgstr "You have already purchased this book."
+
+#: apps/books/views.py:206
+msgid "Hisobingizda mablag' yetarli emas."
+msgstr "Your balance is insufficient."
+
+#: apps/books/views.py:222
+msgid "Kitob muvaffaqiyatli sotib olindi!"
+msgstr "Book purchased successfully!"
+
+#: apps/books/views.py:281
+msgid "Fikringiz uchun rahmat!"
+msgstr "Thank you for your feedback!"
+
+#: apps/books/views.py:297
+msgid "Javob bo'sh bo'lmasligi kerak."
+msgstr "The reply cannot be empty."
+
+#: apps/books/views.py:423
+msgid "Kitob muvaffaqiyatli qo'shildi!"
+msgstr "Book added successfully!"
+
+#: apps/books/views.py:427
+msgid "Yangi kitob qo'shish"
+msgstr "Add a new book"
+
+#: apps/books/views.py:437
+msgid "Kitob yangilandi."
+msgstr "Book updated."
+
+#: apps/books/views.py:441
+msgid "Kitobni tahrirlash"
+msgstr "Edit book"
+
+#: apps/books/views.py:449
+msgid "Kitob o'chirildi."
+msgstr "Book deleted."
+
+#: apps/books/views.py:472
+msgid "Muallif qo'shildi."
+msgstr "Author added."
+
+#: apps/core/admin_views.py:31
+msgid "Sabab"
+msgstr "Reason"
+
+#: apps/core/admin_views.py:42 templates/accounts/password_reset_confirm.html:3
+#: templates/accounts/password_reset_confirm.html:7
+msgid "Yangi parol"
+msgstr "New password"
+
+#: apps/core/admin_views.py:44
+msgid "Kamida 8 belgi"
+msgstr "At least 8 characters"
+
+#: apps/core/admin_views.py:91
+msgid "Administratorni bloklab bo'lmaydi."
+msgstr "An administrator cannot be blocked."
+
+#: apps/core/admin_views.py:105
+msgid "Foydalanuvchi bloklandi."
+msgstr "User blocked."
+
+#: apps/core/admin_views.py:107
+msgid "Blok olib tashlandi."
+msgstr "Block removed."
+
+#: apps/core/admin_views.py:116
+msgid "Administratorni o'chirib bo'lmaydi."
+msgstr "An administrator cannot be deleted."
+
+#: apps/core/admin_views.py:119
+msgid "O'zingizni o'chira olmaysiz."
+msgstr "You cannot delete yourself."
+
+#: apps/core/admin_views.py:124
+#, python-format
+msgid "'%(name)s' foydalanuvchisi o'chirildi."
+msgstr "User '%(name)s' has been deleted."
+
+#: apps/core/admin_views.py:140
+msgid "Xabar yuborildi. Foydalanuvchi saytga kirganda ko'radi."
+msgstr "Message sent. The user will see it when they log in."
+
+#: apps/core/admin_views.py:142
+msgid "Xabar matni bo'sh bo'lmasligi kerak."
+msgstr "The message text cannot be empty."
+
+#: apps/core/admin_views.py:162
+#, python-format
+msgid "'%(name)s' uchun yangi parol o'rnatildi: %(pwd)s"
+msgstr "A new password has been set for '%(name)s': %(pwd)s"
+
+#: apps/core/admin_views.py:166
+msgid "Parol kamida 8 belgidan iborat bo'lishi kerak."
+msgstr "The password must be at least 8 characters."
+
+#: apps/core/admin_views.py:183
+msgid "E'lon barcha foydalanuvchilarga yuborildi."
+msgstr "The announcement was sent to all users."
+
+#: apps/core/admin_views.py:220
+msgid "Bu so'rov allaqachon ko'rib chiqilgan."
+msgstr "This request has already been reviewed."
+
+#: apps/core/admin_views.py:235
+#, python-format
+msgid "%(amount)s so'm to'landi deb belgilandi."
+msgstr "%(amount)s so'm marked as paid."
+
+#: apps/core/admin_views.py:244
+#, python-format
+msgid "So'rov rad etildi, %(amount)s so'm balansga qaytarildi."
+msgstr "Request rejected, %(amount)s so'm returned to the balance."
+
+#: apps/core/ai_views.py:36 apps/core/ai_views.py:71 apps/core/ai_views.py:96
+msgid "So'rovni o'qib bo'lmadi."
+msgstr "Could not read the request."
+
+#: apps/core/ai_views.py:40
+msgid "Xabar bo'sh."
+msgstr "The message is empty."
+
+#: apps/core/ai_views.py:75 templates/books/book_form.html:53
+msgid "Avval kitob nomini kiriting."
+msgstr "Enter the book title first."
+
+#: apps/core/ai_views.py:100
+msgid "Rasm uchun tavsif kiriting."
+msgstr "Enter a description for the image."
+
+#: templates/accounts/admin_login.html:3 templates/accounts/admin_login.html:6
+msgid "Administrator kirishi"
+msgstr "Administrator login"
+
+#: templates/accounts/admin_login.html:7
+msgid "Bu sahifa faqat tizim administratorlari uchun."
+msgstr "This page is only for system administrators."
+
+#: templates/accounts/admin_login.html:18 templates/accounts/login.html:3
+#: templates/accounts/login.html:17
+#: templates/accounts/password_reset_complete.html:8
+#: templates/accounts/register.html:19 templates/base.html:105
+msgid "Kirish"
+msgstr "Login"
+
+#: templates/accounts/login.html:6
+msgid "Tizimga kirish"
+msgstr "Sign in"
+
+#: templates/accounts/login.html:19
+msgid "Parolni unutdingizmi?"
+msgstr "Forgot your password?"
+
+#: templates/accounts/login.html:20
+msgid "Akkountingiz yo'qmi?"
+msgstr "Don't have an account?"
+
+#: templates/accounts/login.html:20 templates/accounts/register.html:3
+#: templates/accounts/register.html:6 templates/accounts/register.html:17
+#: templates/base.html:106 templates/core/home.html:10
+msgid "Ro'yxatdan o'tish"
+msgstr "Register"
+
+#: templates/accounts/password_reset.html:3
+#: templates/accounts/password_reset.html:6
+msgid "Parolni tiklash"
+msgstr "Reset password"
+
+#: templates/accounts/password_reset.html:8
+msgid ""
+"Ro'yxatdan o'tishda ko'rsatgan email manzilingizni kiriting - tiklash "
+"havolasini yuboramiz."
+msgstr "Enter the email you registered with - we'll send you a reset link."
+
+#: templates/accounts/password_reset.html:17 templates/books/_reviews.html:35
+#: templates/books/detail.html:92 templates/core/admin_broadcast.html:24
+#: templates/core/admin_user_detail.html:61 templates/core/ai_assistant.html:41
+msgid "Yuborish"
+msgstr "Submit"
+
+#: templates/accounts/password_reset.html:19
+#: templates/accounts/password_reset_done.html:22
+msgid "Kirish sahifasiga qaytish"
+msgstr "Back to the login page"
+
+#: templates/accounts/password_reset_complete.html:3
+#: templates/accounts/password_reset_complete.html:6
+msgid "Parol o'zgartirildi"
+msgstr "Password changed"
+
+#: templates/accounts/password_reset_complete.html:7
+msgid "Endi yangi parol bilan kirishingiz mumkin."
+msgstr "You can now sign in with your new password."
+
+#: templates/accounts/password_reset_confirm.html:18
+msgid "Parolni o'zgartirish"
+msgstr "Change password"
+
+#: templates/accounts/password_reset_confirm.html:21
+msgid "Havola eskirgan"
+msgstr "The link has expired"
+
+#: templates/accounts/password_reset_confirm.html:22
+msgid ""
+"Bu havola allaqachon ishlatilgan yoki muddati o'tgan. Qaytadan urinib "
+"ko'ring."
+msgstr "This link has already been used or has expired. Please try again."
+
+#: templates/accounts/password_reset_confirm.html:23
+msgid "Qaytadan so'rash"
+msgstr "Request again"
+
+#: templates/accounts/password_reset_done.html:3
+#: templates/accounts/password_reset_done.html:6
+msgid "Havola yuborildi"
+msgstr "Link sent"
+
+#: templates/accounts/password_reset_done.html:9
+msgid ""
+"Agar bunday email ro'yxatdan o'tgan bo'lsa, tiklash havolasi yuborildi. "
+"Pochtangizni tekshiring (spam papkasini ham)."
+msgstr ""
+"If that email is registered, a reset link has been sent. Check your inbox "
+"(and the spam folder)."
+
+#: templates/accounts/password_reset_done.html:11
+msgid "Email xizmati sozlanmagan, shuning uchun xat yuborilmadi."
+msgstr "The email service is not configured, so no message was sent."
+
+#: templates/accounts/password_reset_done.html:16
+msgid "Ishlab chiqish rejimi"
+msgstr "Development mode"
+
+#: templates/accounts/password_reset_done.html:17
+msgid "SMTP sozlanmagani uchun havola shu yerda ko'rsatilyapti:"
+msgstr "Since SMTP is not configured, the link is shown here:"
+
+#: templates/accounts/password_reset_email.txt:1
+#, python-format
+msgid "Assalomu alaykum, %(user)s!"
+msgstr "Hello, %(user)s!"
+
+#: templates/accounts/password_reset_email.txt:3
+msgid ""
+"Elektron Kutubxona saytida parolni tiklash so'raldi. Yangi parol o'rnatish "
+"uchun quyidagi havolaga o'ting:"
+msgstr ""
+"A password reset was requested on Electronic Library. Follow the link below "
+"to set a new password:"
+
+#: templates/accounts/password_reset_email.txt:7
+msgid ""
+"Agar bu siz bo'lmasangiz, bu xatni e'tiborsiz qoldiring - parolingiz "
+"o'zgarmaydi."
+msgstr ""
+"If this wasn't you, just ignore this email - your password won't change."
+
+#: templates/accounts/register.html:19
+msgid "Akkountingiz bormi?"
+msgstr "Already have an account?"
+
+#: templates/accounts/role_select.html:3
+msgid "Rol tanlash"
+msgstr "Choose role"
+
+#: templates/accounts/role_select.html:7
+msgid "Siz kim bo'lib kirmoqchisiz?"
+msgstr "Who do you want to be?"
+
+#: templates/accounts/role_select.html:9
+msgid "Buni keyinroq sozlamalardan istalgan vaqtda o'zgartirishingiz mumkin."
+msgstr "You can change this at any time in settings."
+
+#: templates/accounts/role_select.html:27
+msgid "Kitob qo'shasiz va sotasiz"
+msgstr "You add and sell books"
+
+#: templates/accounts/role_select.html:29
+msgid "Kitob sotib olasiz va o'qiysiz"
+msgstr "You buy and read books"
+
+#: templates/accounts/role_select.html:40
+msgid "Tasdiqlash"
+msgstr "Confirm"
+
+#: templates/accounts/settings.html:3 templates/accounts/settings.html:9
+#: templates/accounts/topup.html:6 templates/base.html:90
+#: templates/core/home.html:41
+msgid "Sozlamalar"
+msgstr "Settings"
+
+#: templates/accounts/settings.html:7 templates/books/checkout.html:6
+#: templates/books/read.html:16 templates/books/seller_dashboard.html:6
+#: templates/core/ai_assistant.html:6 templates/core/weather.html:6
+msgid "Orqaga"
+msgstr "Back"
+
+#: templates/accounts/settings.html:16
+msgid "Sotuvchi rejimida kitob sotasiz, xaridor rejimida kitob sotib olasiz."
+msgstr "In seller mode you sell books, in buyer mode you buy them."
+
+#: templates/accounts/settings.html:29
+msgid "Ko'rinish"
+msgstr "Appearance"
+
+#: templates/accounts/settings.html:30
+msgid "Sayt mavzusi va tilini tanlang."
+msgstr "Choose the site theme and language."
+
+#: templates/accounts/settings.html:60
+msgid "Profil"
+msgstr "Profile"
+
+#: templates/accounts/settings.html:61
+msgid "Bu ma'lumotlar sizning sahifangizda ko'rinadi."
+msgstr "This information appears on your page."
+
+#: templates/accounts/settings.html:69
+msgid "Joriy rasm"
+msgstr "Current photo"
+
+#: templates/accounts/settings.html:93
+msgid "Hisob"
+msgstr "Account"
+
+#: templates/accounts/settings.html:98 templates/accounts/topup.html:12
+#: templates/accounts/topup.html:58 templates/accounts/withdrawal.html:16
+#: templates/books/_book_card.html:16 templates/books/checkout.html:83
+#: templates/books/checkout.html:87 templates/books/detail.html:37
+#: templates/books/my_library.html:6 templates/books/seller_dashboard.html:23
+#: templates/books/seller_dashboard.html:46
+#: templates/books/seller_dashboard.html:127
+#: templates/core/admin_withdrawals.html:19
+msgid "so'm"
+msgstr "UZS"
+
+#: templates/accounts/settings.html:100 templates/accounts/topup.html:45
+msgid "To'ldirish"
+msgstr "Top up"
+
+#: templates/accounts/settings.html:107
+msgid "Yordam"
+msgstr "Help"
+
+#: templates/accounts/settings.html:108
+msgid "Savol yoki muammo bo'lsa, administratorga yozing."
+msgstr "If you have a question or problem, write to the administrator."
+
+#: templates/accounts/settings.html:110 templates/core/home.html:36
+msgid "Administrator bilan bog'lanish"
+msgstr "Contact the administrator"
+
+#: templates/accounts/settings.html:115 templates/books/author_form.html:16
+#: templates/books/book_form.html:32
+msgid "Saqlash"
+msgstr "Save"
+
+#: templates/accounts/settings.html:116
+msgid "Bekor qilish"
+msgstr "Cancel"
+
+#: templates/accounts/topup.html:3 templates/accounts/topup.html:7
+msgid "Hisobni to'ldirish"
+msgstr "Top up balance"
+
+#: templates/accounts/topup.html:11
+msgid "Joriy balans"
+msgstr "Current balance"
+
+#: templates/accounts/topup.html:42 templates/books/checkout.html:43
+msgid ""
+"Bu o'quv loyihasi - haqiqiy to'lov amalga oshirilmaydi va karta ma'lumotlari "
+"saqlanmaydi."
+msgstr ""
+"This is a learning project - no real payment is made and card details are "
+"not stored."
+
+#: templates/accounts/topup.html:50
+msgid "To'ldirishlar tarixi"
+msgstr "Top-up history"
+
+#: templates/accounts/topup.html:53 templates/core/admin_dashboard.html:36
+#: templates/core/admin_users.html:28
+msgid "Sana"
+msgstr "Date"
+
+#: templates/accounts/topup.html:53 templates/core/admin_withdrawals.html:16
+msgid "Karta"
+msgstr "Card"
+
+#: templates/accounts/withdrawal.html:3 templates/accounts/withdrawal.html:8
+#: templates/books/seller_dashboard.html:129
+msgid "Pul yechish"
+msgstr "Withdraw"
+
+#: templates/accounts/withdrawal.html:7
+msgid "Kabinetga"
+msgstr "To dashboard"
+
+#: templates/accounts/withdrawal.html:13
+msgid "Mavjud balans"
+msgstr "Available balance"
+
+#: templates/accounts/withdrawal.html:14
+msgid "Kitob sotuvidan tushgan mablag'"
+msgstr "Earnings from book sales"
+
+#: templates/accounts/withdrawal.html:22
+msgid "So'rov ko'rib chiqilmoqda"
+msgstr "Request under review"
+
+#: templates/accounts/withdrawal.html:24
+#, python-format
+msgid ""
+"\n"
+"          %(amount)s so'm %(card)s kartasiga o'tkazilishi kutilmoqda.\n"
+"        "
+msgstr ""
+
+#: templates/accounts/withdrawal.html:29
+msgid "Yangi so'rov yuborish uchun avval shu so'rov ko'rib chiqilishi kerak."
+msgstr "Wait for this request to be reviewed before submitting a new one."
+
+#: templates/accounts/withdrawal.html:34
+msgid "Yangi so'rov"
+msgstr "New request"
+
+#: templates/accounts/withdrawal.html:36
+#, python-format
+msgid "Eng kam summa — %(min)s so'm."
+msgstr "The minimum amount is %(min)s so'm."
+
+#: templates/accounts/withdrawal.html:37
+msgid "Summa so'rov yuborilishi bilan balansdan ushlab qolinadi."
+msgstr "The amount is held from your balance as soon as you submit the request."
+
+#: templates/accounts/withdrawal.html:50
+msgid "So'rov yuborish"
+msgstr "Submit request"
+
+#: templates/accounts/withdrawal.html:56
+msgid "So'rovlar tarixi"
+msgstr "Request history"
+
+#: templates/accounts/withdrawal.html:71
+msgid "Hali so'rov yuborilmagan."
+msgstr "No requests yet."
+
+#: templates/base.html:7 templates/base.html:14 templates/base.html:142
+msgid "Elektron Kutubxona"
+msgstr "Electronic Library"
+
+#: templates/base.html:20 templates/books/my_library.html:3
+#: templates/books/my_library.html:5
+msgid "Mening kutubxonam"
+msgstr "My library"
+
+#: templates/base.html:23
+msgid "Kabinet"
+msgstr "Dashboard"
+
+#: templates/base.html:24 templates/books/book_form.html:6
+#: templates/books/my_books.html:3 templates/books/my_books.html:6
+msgid "Mening kitoblarim"
+msgstr "My books"
+
+#: templates/base.html:25 templates/books/my_books.html:7
+#: templates/books/seller_dashboard.html:15
+msgid "Kitob qo'shish"
+msgstr "Add book"
+
+#: templates/base.html:28 templates/base.html:89
+#: templates/core/ai_assistant.html:3 templates/core/ai_assistant.html:9
+msgid "AI yordamchi"
+msgstr "AI assistant"
+
+#: templates/base.html:31 templates/core/admin_users.html:6
+msgid "Statistika"
+msgstr "Statistics"
+
+#: templates/base.html:33
+msgid "To'lovlar"
+msgstr "Payouts"
+
+#: templates/base.html:41
+msgid "Profil menyusi"
+msgstr "Profile menu"
+
+#: templates/base.html:93
+msgid "Chiqish"
+msgstr "Logout"
+
+#: templates/base.html:118
+msgid "Administratordan xabar"
+msgstr "Message from the administrator"
+
+#: templates/base.html:124
+msgid "Yopish"
+msgstr "Close"
+
+#: templates/base.html:142
+msgid "Barcha huquqlar himoyalangan."
+msgstr "All rights reserved."
+
+#: templates/books/_book_card.html:19 templates/books/my_library.html:41
+msgid "Batafsil"
+msgstr "Details"
+
+#: templates/books/_reviews.html:27
+msgid "Javob berish"
+msgstr "Reply"
+
+#: templates/books/_reviews.html:64
+msgid "Bu kitobga hali sharh yozilmagan. Birinchi bo'ling!"
+msgstr "This book has no reviews yet. Be the first!"
+
+#: templates/books/author_detail.html:7
+msgid "Tug'ilgan sana"
+msgstr "Date of birth"
+
+#: templates/books/author_detail.html:11
+msgid "Kitoblari"
+msgstr "Books"
+
+#: templates/books/author_detail.html:16
+msgid "Bu muallifning kitoblari yo'q."
+msgstr "This author has no books yet."
+
+#: templates/books/author_form.html:3 templates/books/author_list.html:8
+msgid "Muallif qo'shish"
+msgstr "Add author"
+
+#: templates/books/author_form.html:6 templates/books/book_form.html:10
+msgid "Yangi muallif qo'shish"
+msgstr "Add new author"
+
+#: templates/books/author_list.html:24
+msgid "kitob"
+msgstr "book"
+
+#: templates/books/author_list.html:27
+msgid "Mualliflar mavjud emas."
+msgstr "No authors yet."
+
+#: templates/books/book_form.html:21
+msgid "AI tavsif yozib bersin"
+msgstr "Let AI write the description"
+
+#: templates/books/book_form.html:27
+msgid "Faqat PDF fayl qabul qilinadi."
+msgstr "Only PDF files are accepted."
+
+#: templates/books/catalog.html:3 templates/books/catalog.html:5
+#: templates/books/detail.html:6
+msgid "Kitoblar katalogi"
+msgstr "Book catalog"
+
+#: templates/books/catalog.html:32
+msgid "Filtrlash"
+msgstr "Filter"
+
+#: templates/books/catalog.html:39 templates/core/admin_users.html:52
+msgid "Hech narsa topilmadi."
+msgstr "Nothing found."
+
+#: templates/books/checkout.html:3 templates/books/detail.html:51
+msgid "Sotib olish"
+msgstr "Buy"
+
+#: templates/books/checkout.html:7
+msgid "Buyurtmani rasmiylashtirish"
+msgstr "Checkout"
+
+#: templates/books/checkout.html:15
+msgid "To'lov"
+msgstr "Payment"
+
+#: templates/books/checkout.html:16
+msgid "To'lov bank kartasi orqali amalga oshiriladi."
+msgstr "Payment is made by bank card."
+
+#: templates/books/checkout.html:21
+msgid "Karta orqali"
+msgstr "By card"
+
+#: templates/books/checkout.html:22
+msgid "Summa hisobingizdan darhol yechiladi."
+msgstr "The amount is deducted from your balance immediately."
+
+#: templates/books/checkout.html:51
+msgid "Buyurtma"
+msgstr "Order"
+
+#: templates/books/checkout.html:74
+msgid "Sahifalar"
+msgstr "Pages"
+
+#: templates/books/checkout.html:82
+msgid "Jami"
+msgstr "Total"
+
+#: templates/books/checkout.html:92
+msgid "Tasdiqlash va sotib olish"
+msgstr "Confirm and buy"
+
+#: templates/books/checkout.html:100
+msgid "Yoqtirdingiz"
+msgstr "You liked it"
+
+#: templates/books/checkout.html:109
+msgid "Xaridorlar fikri"
+msgstr "What buyers say"
+
+#: templates/books/detail.html:27
+msgid "bet"
+msgstr "pages"
+
+#: templates/books/detail.html:33
+msgid "sharh"
+msgstr "review"
+
+#: templates/books/detail.html:45
+msgid "Siz bu kitobni sotib olgansiz"
+msgstr "You have purchased this book"
+
+#: templates/books/detail.html:47 templates/books/my_library.html:37
+#: templates/books/read.html:3
+msgid "O'qish"
+msgstr "Read"
+
+#: templates/books/detail.html:48 templates/books/read.html:37
+msgid "Yuklab olish"
+msgstr "Download"
+
+#: templates/books/detail.html:54
+msgid "Sotib olish uchun tizimga kiring"
+msgstr "Sign in to buy"
+
+#: templates/books/detail.html:79
+msgid "Sharhingizni tahrirlash"
+msgstr "Edit your review"
+
+#: templates/books/detail.html:79
+msgid "Baholang va fikr bildiring"
+msgstr "Rate and leave a review"
+
+#: templates/books/detail.html:84
+msgid "Yulduzcha"
+msgstr "Rating (stars)"
+
+#: templates/books/my_books.html:19
+msgid "Nomi"
+msgstr "Title"
+
+#: templates/books/my_books.html:20 templates/books/seller_dashboard.html:71
+msgid "Narx"
+msgstr "Price"
+
+#: templates/books/my_books.html:20 templates/books/seller_dashboard.html:74
+msgid "Reyting"
+msgstr "Rating"
+
+#: templates/books/my_books.html:33 templates/books/seller_dashboard.html:93
+msgid "Tahrirlash"
+msgstr "Edit"
+
+#: templates/books/my_books.html:36
+msgid "O'chirish"
+msgstr "Delete"
+
+#: templates/books/my_books.html:41 templates/books/seller_dashboard.html:101
+msgid "Hali kitob qo'shmagansiz."
+msgstr "You haven't added any books yet."
+
+#: templates/books/my_library.html:17
+msgid "Sotib olingan"
+msgstr "Purchased"
+
+#: templates/books/my_library.html:24
+msgid "O'qib bo'lingan"
+msgstr "Finished"
+
+#: templates/books/my_library.html:26
+msgid "sahifa"
+msgstr "page"
+
+#: templates/books/my_library.html:35
+msgid "Davom ettirish"
+msgstr "Continue"
+
+#: templates/books/my_library.html:45
+msgid "Hali hech qanday kitob sotib olmagansiz."
+msgstr "You haven't bought any books yet."
+
+#: templates/books/read.html:11
+msgid "Kitobni ochib bo'lmadi."
+msgstr "Could not open the book."
+
+#: templates/books/read.html:24
+msgid "Oldingi sahifa"
+msgstr "Previous page"
+
+#: templates/books/read.html:26
+msgid "Sahifa"
+msgstr "Page"
+
+#: templates/books/read.html:29
+msgid "Keyingi sahifa"
+msgstr "Next page"
+
+#: templates/books/read.html:33
+msgid "Kichraytirish"
+msgstr "Zoom out"
+
+#: templates/books/read.html:35
+msgid "Kattalashtirish"
+msgstr "Zoom in"
+
+#: templates/books/read.html:36
+msgid "Butun ekran"
+msgstr "Fullscreen"
+
+#: templates/books/read.html:46
+msgid "Kitob yuklanmoqda…"
+msgstr "Loading the book…"
+
+#: templates/books/read.html:52
+msgid "← → tugmalari bilan varaqlang. To'xtagan joyingiz avtomatik saqlanadi."
+msgstr "Use ← → to turn pages. Your place is saved automatically."
+
+#: templates/books/seller_dashboard.html:3
+#: templates/books/seller_dashboard.html:10
+msgid "Sotuvchi kabineti"
+msgstr "Seller dashboard"
+
+#: templates/books/seller_dashboard.html:11
+msgid "Kitoblaringiz qanday sotilayotgani."
+msgstr "How your books are selling."
+
+#: templates/books/seller_dashboard.html:14
+msgid "Savdo hisoboti (Excel)"
+msgstr "Sales report (Excel)"
+
+#: templates/books/seller_dashboard.html:21
+msgid "Umumiy daromad"
+msgstr "Total revenue"
+
+#: templates/books/seller_dashboard.html:26
+msgid "Sotilgan nusxalar"
+msgstr "Copies sold"
+
+#: templates/books/seller_dashboard.html:28
+msgid "ta xarid"
+msgstr "purchases"
+
+#: templates/books/seller_dashboard.html:31
+#: templates/core/admin_dashboard.html:15
+msgid "Xaridorlar"
+msgstr "Buyers"
+
+#: templates/books/seller_dashboard.html:33
+msgid "ta noyob xaridor"
+msgstr "unique buyers"
+
+#: templates/books/seller_dashboard.html:38
+msgid "tasi sotuvda"
+msgstr "on sale"
+
+#: templates/books/seller_dashboard.html:45
+msgid "Oxirgi 30 kun"
+msgstr "Last 30 days"
+
+#: templates/books/seller_dashboard.html:64
+msgid "Kitoblar kesimida"
+msgstr "By book"
+
+#: templates/books/seller_dashboard.html:72
+msgid "Sotildi"
+msgstr "Sold"
+
+#: templates/books/seller_dashboard.html:73
+msgid "Daromad"
+msgstr "Revenue"
+
+#: templates/books/seller_dashboard.html:92
+msgid "Sotuvda emas"
+msgstr "Not for sale"
+
+#: templates/books/seller_dashboard.html:107
+msgid "Oxirgi sotuvlar"
+msgstr "Recent sales"
+
+#: templates/books/seller_dashboard.html:119
+msgid "Hali sotuv bo'lmagan."
+msgstr "No sales yet."
+
+#: templates/books/seller_dashboard.html:126
+#: templates/core/admin_user_detail.html:30
+msgid "Balans"
+msgstr "Balance"
+
+#: templates/books/seller_dashboard.html:148
+msgid ""
+"Sotuvdan tushgan pulni istalgan vaqtda kartangizga yechib olishingiz mumkin."
+msgstr "You can withdraw your earnings to your card at any time."
+
+#: templates/core/admin_broadcast.html:3 templates/core/admin_broadcast.html:7
+#: templates/core/admin_dashboard.html:8 templates/core/admin_users.html:10
+msgid "Hammaga e'lon"
+msgstr "Announcement to all"
+
+#: templates/core/admin_broadcast.html:11
+msgid ""
+"E'lon barcha foydalanuvchilarga yuboriladi va ular saytga kirganda ko'rinadi."
+msgstr "The announcement goes to all users and appears when they log in."
+
+#: templates/core/admin_broadcast.html:29
+msgid "Oldingi e'lonlar"
+msgstr "Previous announcements"
+
+#: templates/core/admin_dashboard.html:3
+msgid "Admin statistika"
+msgstr "Admin statistics"
+
+#: templates/core/admin_dashboard.html:5
+msgid "Boshqaruv paneli - statistika"
+msgstr "Admin panel - statistics"
+
+#: templates/core/admin_dashboard.html:7
+msgid "Foydalanuvchilarni boshqarish"
+msgstr "Manage users"
+
+#: templates/core/admin_dashboard.html:9
+msgid "To'liq Django admin panelga o'tish"
+msgstr "Go to the full Django admin panel"
+
+#: templates/core/admin_dashboard.html:13
+msgid "Jami foydalanuvchilar"
+msgstr "Total users"
+
+#: templates/core/admin_dashboard.html:14
+msgid "Sotuvchilar"
+msgstr "Sellers"
+
+#: templates/core/admin_dashboard.html:18
+msgid "Jami kitoblar"
+msgstr "Total books"
+
+#: templates/core/admin_dashboard.html:19
+msgid "Sotuvdagi kitoblar"
+msgstr "Books on sale"
+
+#: templates/core/admin_dashboard.html:20
+msgid "Xaridlar soni"
+msgstr "Number of purchases"
+
+#: templates/core/admin_dashboard.html:22
+msgid "Umumiy savdo (so'm)"
+msgstr "Total sales (UZS)"
+
+#: templates/core/admin_dashboard.html:26
+msgid "Kitoblar Excel"
+msgstr "Books Excel"
+
+#: templates/core/admin_dashboard.html:27
+msgid "Kitoblar PDF"
+msgstr "Books PDF"
+
+#: templates/core/admin_dashboard.html:28
+msgid "Mualliflar Excel"
+msgstr "Authors Excel"
+
+#: templates/core/admin_dashboard.html:29
+msgid "Mualliflar PDF"
+msgstr "Authors PDF"
+
+#: templates/core/admin_dashboard.html:32
+msgid "So'nggi ro'yxatdan o'tganlar"
+msgstr "Recently registered"
+
+#: templates/core/admin_dashboard.html:52
+msgid ""
+"Parollar bir tomonlama shifrlangan holda saqlanadi va ularni ochib "
+"bo'lmaydi. Foydalanuvchi kartasida yangi parol belgilashingiz mumkin."
+msgstr ""
+"Passwords are stored irreversibly encrypted and cannot be revealed. You can "
+"set a new password on the user's card."
+
+#: templates/core/admin_dashboard.html:55
+msgid "Eng faol sotuvchilar"
+msgstr "Most active sellers"
+
+#: templates/core/admin_dashboard.html:58
+msgid "Kitoblar soni"
+msgstr "Number of books"
+
+#: templates/core/admin_user_detail.html:20 templates/core/admin_users.html:44
+msgid "Admin"
+msgstr "Admin"
+
+#: templates/core/admin_user_detail.html:22 templates/core/admin_users.html:46
+msgid "Faol"
+msgstr "Active"
+
+#: templates/core/admin_user_detail.html:34
+msgid "Ma'lumotlar"
+msgstr "Details"
+
+#: templates/core/admin_user_detail.html:39
+msgid "Ro'yxatdan o'tgan"
+msgstr "Registered"
+
+#: templates/core/admin_user_detail.html:40
+msgid "Oxirgi kirish"
+msgstr "Last login"
+
+#: templates/core/admin_user_detail.html:49
+msgid "Xabar yuborish"
+msgstr "Send a message"
+
+#: templates/core/admin_user_detail.html:50
+msgid "Foydalanuvchi saytga kirganda bu xabarni ko'radi."
+msgstr "The user will see this message when they log in."
+
+#: templates/core/admin_user_detail.html:66
+msgid "Yuborilgan xabarlar"
+msgstr "Sent messages"
+
+#: templates/core/admin_user_detail.html:78
+msgid "Parolni yangilash"
+msgstr "Update password"
+
+#: templates/core/admin_user_detail.html:80
+msgid ""
+"Mavjud parolni ko'rsatib bo'lmaydi - u bir tomonlama shifrlangan holda "
+"saqlanadi va ochib bo'lmaydi. Yangi parol belgilashingiz mumkin."
+msgstr ""
+"The current password cannot be shown - it is stored irreversibly encrypted. "
+"You can set a new one instead."
+
+#: templates/core/admin_user_detail.html:88
+msgid "Parolni o'rnatish"
+msgstr "Set password"
+
+#: templates/core/admin_user_detail.html:93
+msgid "Xavfli amallar"
+msgstr "Danger zone"
+
+#: templates/core/admin_user_detail.html:105
+msgid "Blokni olib tashlash"
+msgstr "Unblock"
+
+#: templates/core/admin_user_detail.html:105
+msgid "Bloklash"
+msgstr "Block"
+
+#: templates/core/admin_user_detail.html:113
+msgid "Foydalanuvchi butunlay ochiriladi. Davom etamizmi?"
+msgstr "The user will be deleted permanently. Continue?"
+
+#: templates/core/admin_user_detail.html:115
+msgid "Foydalanuvchini o'chirish"
+msgstr "Delete user"
+
+#: templates/core/admin_users.html:15
+msgid "Username yoki email"
+msgstr "Username or email"
+
+#: templates/core/admin_users.html:17
+msgid "Qidirish"
+msgstr "Search"
+
+#: templates/core/admin_users.html:27
+msgid "Holat"
+msgstr "Status"
+
+#: templates/core/admin_users.html:49
+msgid "Boshqarish"
+msgstr "Manage"
+
+#: templates/core/admin_withdrawals.html:6
+msgid "Statistikaga"
+msgstr "To statistics"
+
+#: templates/core/admin_withdrawals.html:10
+msgid "Kutayotgan so'rovlar"
+msgstr "Pending requests"
+
+#: templates/core/admin_withdrawals.html:22
+msgid "Izoh (ixtiyoriy)"
+msgstr "Comment (optional)"
+
+#: templates/core/admin_withdrawals.html:27
+msgid "Rad etish"
+msgstr "Reject"
+
+#: templates/core/admin_withdrawals.html:32
+msgid "Kutayotgan so'rov yo'q."
+msgstr "No pending requests."
+
+#: templates/core/admin_withdrawals.html:37
+msgid "Ko'rib chiqilganlar"
+msgstr "Reviewed"
+
+#: templates/core/admin_withdrawals.html:52
+msgid "Hozircha bo'sh."
+msgstr "Nothing here yet."
+
+#: templates/core/ai_assistant.html:12
+msgid "Suhbatni tozalash"
+msgstr "Clear chat"
+
+#: templates/core/ai_assistant.html:18
+msgid "AI kaliti hali sozlanmagan. .env faylida AI_API_KEY ni to'ldiring."
+msgstr "The AI key is not configured yet. Fill in AI_API_KEY in the .env file."
+
+#: templates/core/ai_assistant.html:19
+msgid "Bepul kalit olish"
+msgstr "Get a free key"
+
+#: templates/core/ai_assistant.html:29
+msgid ""
+"Kitoblar haqida so'rang - tavsif yozib beraman, janr bo'yicha maslahat "
+"beraman yoki sayt qanday ishlashini tushuntiraman."
+msgstr ""
+"Ask about books - I can write a description, suggest a genre, or explain how "
+"the site works."
+
+#: templates/core/ai_assistant.html:31
+msgid "Detektiv janridagi kitob tavsiya qil"
+msgstr "Recommend a detective novel"
+
+#: templates/core/ai_assistant.html:32
+msgid "Abdulla Qodiriy haqida gapirib ber"
+msgstr "Tell me about Abdulla Qodiriy"
+
+#: templates/core/ai_assistant.html:33
+msgid "Kitobga qanday tavsif yozsam bo'ladi?"
+msgstr "How should I write a book description?"
+
+#: templates/core/ai_assistant.html:40
+msgid "Savolingizni yozing..."
+msgstr "Type your question..."
+
+#: templates/core/ai_assistant.html:45
+msgid "Rasm generatsiya qilish"
+msgstr "Generate an image"
+
+#: templates/core/ai_assistant.html:46
+msgid "Kitob muqovasi uchun rasm yaratib beraman."
+msgstr "I'll create an image for the book cover."
+
+#: templates/core/ai_assistant.html:49
+msgid "Masalan: eski kutubxona, kuzgi rang"
+msgstr "For example: old library, autumn tones"
+
+#: templates/core/ai_assistant.html:50
+msgid "Yaratish"
+msgstr "Create"
+
+#: templates/core/ai_assistant.html:147
+msgid "Rasmni ochish"
+msgstr "Open image"
+
+#: templates/core/home.html:5
+msgid "Elektron Kutubxona bozori"
+msgstr "E-book marketplace"
+
+#: templates/core/home.html:6
+msgid ""
+"Elektron kitoblarni soting va sotib oling. O'zbek, rus va ingliz tillaridagi "
+"kitoblar bir joyda."
+msgstr ""
+"Sell and buy e-books. Books in Uzbek, Russian and English languages in one "
+"place."
+
+#: templates/core/home.html:8
+msgid "Kitoblarni ko'rish"
+msgstr "Browse books"
+
+#: templates/core/home.html:26 templates/core/weather.html:3
+msgid "Ob-havo"
+msgstr "Weather"
+
+#: templates/core/home.html:31
+msgid "AI-yordamchi"
+msgstr "AI assistant"
+
+#: templates/core/home.html:46
+msgid "Yangi kitoblar"
+msgstr "New books"
+
+#: templates/core/home.html:51
+msgid "Hozircha kitoblar yo'q."
+msgstr "No books yet."
+
+#: templates/core/home.html:55
+msgid "Eng yuqori baholangan"
+msgstr "Top rated"
+
+#: templates/core/home.html:60
+msgid "Hozircha baholangan kitoblar yo'q."
+msgstr "No rated books yet."
+
+#: templates/core/weather.html:9
+msgid "Joylashuvingiz aniqlanmoqda…"
+msgstr "Detecting your location…"
+
+#: templates/core/weather.html:27
+msgid "Tafsilotlar"
+msgstr "Details"
+
+#: templates/core/weather.html:30
+msgid "Soatlik prognoz — 24 soat"
+msgstr "Hourly forecast — 24 hours"
+
+#: templates/core/weather.html:35
+msgid "Haftalik prognoz"
+msgstr "Weekly forecast"
+
+#: templates/core/weather.html:48
+msgid "Yakshanba"
+msgstr "Sunday"
+
+#: templates/core/weather.html:48
+msgid "Dushanba"
+msgstr "Monday"
+
+#: templates/core/weather.html:48
+msgid "Seshanba"
+msgstr "Tuesday"
+
+#: templates/core/weather.html:49
+msgid "Chorshanba"
+msgstr "Wednesday"
+
+#: templates/core/weather.html:49
+msgid "Payshanba"
+msgstr "Thursday"
+
+#: templates/core/weather.html:49
+msgid "Juma"
+msgstr "Friday"
+
+#: templates/core/weather.html:49
+msgid "Shanba"
+msgstr "Saturday"
+
+#: templates/core/weather.html:50
+msgid "Bugun"
+msgstr "Today"
+
+#: templates/core/weather.html:51
+msgid "Ertaga"
+msgstr "Tomorrow"
+
+#: templates/core/weather.html:54
+msgid "Ochiq havo"
+msgstr "Clear"
+
+#: templates/core/weather.html:54
+msgid "Deyarli ochiq"
+msgstr "Mostly clear"
+
+#: templates/core/weather.html:55
+msgid "Bulutli oraliq"
+msgstr "Partly cloudy"
+
+#: templates/core/weather.html:55
+msgid "Bulutli"
+msgstr "Cloudy"
+
+#: templates/core/weather.html:56
+msgid "Tuman"
+msgstr "Fog"
+
+#: templates/core/weather.html:56
+msgid "Muzli tuman"
+msgstr "Freezing fog"
+
+#: templates/core/weather.html:57
+msgid "Mayda yomg'ir"
+msgstr "Drizzle"
+
+#: templates/core/weather.html:57 templates/core/weather.html:60
+msgid "Yomg'ir"
+msgstr "Rain"
+
+#: templates/core/weather.html:58 templates/core/weather.html:60
+msgid "Kuchli yomg'ir"
+msgstr "Heavy rain"
+
+#: templates/core/weather.html:58 templates/core/weather.html:61
+msgid "Muzli yomg'ir"
+msgstr "Freezing rain"
+
+#: templates/core/weather.html:59 templates/core/weather.html:61
+msgid "Kuchli muzli yomg'ir"
+msgstr "Heavy freezing rain"
+
+#: templates/core/weather.html:59
+msgid "Yengil yomg'ir"
+msgstr "Light rain"
+
+#: templates/core/weather.html:62
+msgid "Yengil qor"
+msgstr "Light snow"
+
+#: templates/core/weather.html:62
+msgid "Qor"
+msgstr "Snow"
+
+#: templates/core/weather.html:63
+msgid "Kuchli qor"
+msgstr "Heavy snow"
+
+#: templates/core/weather.html:63
+msgid "Qor donachalari"
+msgstr "Snow grains"
+
+#: templates/core/weather.html:64
+msgid "Jala"
+msgstr "Showers"
+
+#: templates/core/weather.html:64
+msgid "Kuchli jala"
+msgstr "Heavy showers"
+
+#: templates/core/weather.html:65
+msgid "Juda kuchli jala"
+msgstr "Violent showers"
+
+#: templates/core/weather.html:65
+msgid "Qor jalasi"
+msgstr "Snow showers"
+
+#: templates/core/weather.html:66
+msgid "Kuchli qor jalasi"
+msgstr "Heavy snow showers"
+
+#: templates/core/weather.html:66
+msgid "Momaqaldiroq"
+msgstr "Thunderstorm"
+
+#: templates/core/weather.html:67
+msgid "Do'l bilan momaqaldiroq"
+msgstr "Thunderstorm with hail"
+
+#: templates/core/weather.html:67
+msgid "Kuchli do'l"
+msgstr "Heavy hail"
+
+#: templates/core/weather.html:162
+msgid "his qiladi"
+msgstr "feels like"
+
+#: templates/core/weather.html:170
+msgid "Namlik"
+msgstr "Humidity"
+
+#: templates/core/weather.html:171
+msgid "Shamol"
+msgstr "Wind"
+
+#: templates/core/weather.html:172
+msgid "Bosim"
+msgstr "Pressure"
+
+#: templates/core/weather.html:173
+msgid "UF-indeks"
+msgstr "UV index"
+
+#: templates/core/weather.html:174 templates/core/weather.html:205
+msgid "Yog'ingarchilik"
+msgstr "Precipitation"
+
+#: templates/core/weather.html:175
+msgid "Quyosh"
+msgstr "Sun"
+
+#: templates/core/weather.html:216
+msgid "Ob-havo ma'lumotini olib bo'lmadi."
+msgstr "Could not load the weather data."
